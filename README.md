@@ -1,12 +1,14 @@
 # RealFlow Gate
 
+🇫🇷 Français · [🇬🇧 English](README.en.md)
+
 **Un filtre anti-wash public, vérifiable et contestable pour les programmes d'incentives : seuls les flux réels sont récompensés.**
 
 > Les programmes d'incentives (fondations, trésoreries de DAO, conseils de grants, marketplaces d'agents) paient de « l'activité » ou du « volume ». Une grande partie de cette activité est fabriquée : un acteur se paie lui-même, fait circuler l'argent en boucle ou s'auto-évalue. Les outils anti-fraude actuels gardent leurs règles secrètes. RealFlow Gate publie des règles que **n'importe qui peut rejouer**, laisse **n'importe qui contester** un verdict, et n'est payé **que sur l'argent qu'il fait économiser**.
 
 **Statut :** conception. Pas encore de code.
 **Licence :** Apache 2.0
-**Langue :** ce document est en français ; une version anglaise suivra.
+**Langue :** ce document est la version française. La version anglaise est [README.en.md](README.en.md).
 
 ---
 
@@ -73,7 +75,7 @@ Ordres de grandeur relevés dans nos recherches préalables (décembre 2026, à 
 |---|---|
 | ~21 % des règlements x402 sur Base sont fictifs, et ~64 % restent à l'intérieur d'un groupe d'adresses liées | arXiv 2607.12575 |
 | Sur ~44 M$ de volume x402 étudié, seuls ~187 k$ atteignent de façon prouvable un service identifié | arXiv 2607.12575 |
-| 94,85 % du volume des jobs ERC-8183 terminés (contrat AgenticCommerceV3 sur Base) est évalué par l'acheteur lui-même | Ethereum Magicians, fil ERC-8183, message #494 |
+| 94,85 % du volume des jobs ERC-8183 terminés (contrat AgenticCommerceV3 sur Base) est évalué par le client lui-même | Ethereum Magicians, fil ERC-8183, message #494 |
 | Seuls ~0,13 à 0,15 % des avis ERC-8004 sur Base sont précédés d'un paiement de l'évaluateur à l'agent | AgenticFinanceGraph, mesures mensuelles |
 | 59 à 91 % des évaluateurs ERC-8004 présentent un comportement Sybil coordonné selon la chaîne | Xiong et al., arXiv 2606.26028 |
 | Une issue publique de Virtuals ACP (#172) signale qu'un pool d'incentives d'environ 163 k$ récompense du wash | GitHub Virtuals |
@@ -405,7 +407,7 @@ flowchart LR
 
 | Phase | Contenu | Livrable |
 |---|---|---|
-| **0. Replay** | Indexer les règles déterministes sur x402 (Base) et les jobs ERC-8183. Les appliquer aux paiements passés d'un programme réel. | Rapport public : « X $ versés à du wash prouvable, voici les transactions » |
+| **0. Replay** | Indexer les paiements x402 (Base) et les jobs ERC-8183, puis leur appliquer les règles déterministes. Les appliquer aux paiements passés d'un programme réel. | Rapport public : « X $ versés à du wash prouvable, voici les transactions » |
 | **1. Validation** | Envoyer le rapport à 5 financeurs ou délégués. Proposer un pilote payé au résultat. Contacter Merkl comme partenaire. | Au moins un pilote accepté |
 | **2. Contrats** | `RuleRegistry`, `EpochRoots`, `DisputeGame` sur testnet. Adaptateur qui lit la racine comme blacklist Merkl. | Démo de bout en bout |
 | **3. Pilote** | Une époque réelle de 10 à 50 k$, avec prime de contestation publique. | Rapport avant / après publié sur le forum de gouvernance |
@@ -459,7 +461,7 @@ Dans ce cas, le projet s'arrête ou se recentre plutôt que de construire un pro
 | **ERC-8505** | Standard Ethereum (Draft) d'enregistrements de travail évalué. |
 | **ERC-8478** | Standard Ethereum (Draft) de vérification du bénéficiaire x402. |
 | **Hyperstructure** | Protocole qui fonctionne indéfiniment, sans administrateur, sans permission, avec des frais nuls ou fixés à l'avance. |
-| **Builder fee** | Part fixée dans le code pour l'intégrateur qui apporte le flux. |
+| **Builder fee** | Part fixée dans le code pour l'intégrateur qui apporte le programme. |
 
 ---
 
