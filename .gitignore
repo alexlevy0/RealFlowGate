@@ -1,0 +1,6 @@
+# Données réelles et rapports : jamais dans le dépôt public
+replay/data/
+replay/out/
+*.env
+.env*
+__pycache__/
