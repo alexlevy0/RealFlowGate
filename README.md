@@ -394,6 +394,8 @@ flowchart LR
 
 ## 15. Feuille de route
 
+Le périmètre exact du MVP est détaillé dans [docs/MVP.md](docs/MVP.md).
+
 ```mermaid
 flowchart LR
     P0["Phase 0 · Semaines 1-2<br/>Replay sur un programme réel<br/>rapport chiffré"]
